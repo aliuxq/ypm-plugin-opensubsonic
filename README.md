@@ -121,6 +121,11 @@ tools/test.mjs          自动化测试
 tools/fixtures.mjs      模拟库数据
 ```
 
+## 作者与致谢
+
+- 作者 / 维护者：[aliuxq](https://github.com/aliuxq)
+- 代码实现：由 **DeepSeek** 协助编写，作者负责需求、取舍与验证
+
 ## 许可
 
 本项目采用 [MIT 许可证](LICENSE)。

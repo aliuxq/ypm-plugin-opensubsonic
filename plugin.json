@@ -3,7 +3,7 @@
   "name": "OpenSubsonic",
   "version": "1.0.0",
   "description": "把你的 Navidrome / Gonic / Airsonic / Ampache 等自建音乐服务器接入 YesPlayMusic。",
-  "author": { "name": "aliuxq" },
+  "author": { "name": "aliuxq & DeepSeek" },
   "repository": "https://github.com/aliuxq/ypm-plugin-opensubsonic",
   "minAppVersion": "3.0.0",
   "main": "index.js",
