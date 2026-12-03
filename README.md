@@ -52,7 +52,13 @@
 
 **方式一：从 GitHub 安装（推荐）**
 
-设置 → 插件 → 安装插件 → 粘贴本仓库地址https://github.com/aliuxq/ypm-plugin-opensubsonic → 确认权限 → 安装。
+设置 → 插件 → 安装插件 → 粘贴仓库地址：
+
+```
+https://github.com/aliuxq/ypm-plugin-opensubsonic
+```
+
+确认权限清单后安装。
 
 **方式二：从本地文件夹安装**
 
