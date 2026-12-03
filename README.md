@@ -4,7 +4,29 @@
 
 *An OpenSubsonic / Subsonic music source plugin for YesPlayMusic.*
 
+非官方插件，与 YesPlayMusic 官方无隶属关系。
+
 支持 Navidrome、Gonic、Airsonic、Ampache、Funkwhale、Jellyfin（Subsonic 兼容模式）等一切实现了 Subsonic API 1.16.1 及以上的服务器。
+
+> [!WARNING]
+> **本项目处于开发阶段**，功能与行为仍可能变动，也可能存在尚未发现的问题。不建议在重要场景下依赖它。
+>
+> 使用中遇到 bug、崩溃或不符合预期的行为，请到 [Issues](https://github.com/aliuxq/ypm-plugin-opensubsonic/issues) 反馈，并尽量附上：
+> 服务器类型与版本（如 Navidrome 0.54）、YesPlayMusic 版本、复现步骤、插件「诊断日志」里的相关片段。
+
+## 适用场景
+
+**适合你，如果：**
+
+- 你的音乐放在 NAS 或自建服务器上，跑着 Navidrome / Gonic / Airsonic / Ampache / Funkwhale 等，想用桌面客户端听
+- 你想在同一个客户端里并列搜索在线源和自建曲库
+- 你希望红心、歌单在手机端和桌面端保持一致
+
+**不适合你，如果：**
+
+- 你没有自建音乐服务器 —— 本插件不提供任何音乐内容，它只连接你自己的库
+- 你需要插件控制播放（切歌、拖动进度）—— 插件体系不开放这类能力
+- 你的服务器必须走网页登录才能访问 —— 目前只支持 Subsonic 的密码 / API Key 认证
 
 ## 能力
 
