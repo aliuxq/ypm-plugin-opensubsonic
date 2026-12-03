@@ -1,0 +1,14 @@
+{
+  "name": "yesplaymusic-plugin-opensubsonic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenSubsonic music source plugin for YesPlayMusic",
+  "scripts": {
+    "mock": "node tools/mock-server.mjs",
+    "test": "node tools/test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

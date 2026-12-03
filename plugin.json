@@ -1,0 +1,50 @@
+{
+  "id": "aliuxq.opensubsonic",
+  "name": "OpenSubsonic",
+  "version": "1.0.0",
+  "description": "把你的 Navidrome / Gonic / Airsonic / Ampache 等自建音乐服务器接入 YesPlayMusic。",
+  "author": { "name": "aliuxq" },
+  "minAppVersion": "3.0.0",
+  "main": "index.js",
+  "playback": "stream",
+  "navigation": [
+    { "builtin": "home" },
+    { "builtin": "liked" },
+    { "builtin": "savedAlbums" },
+    { "title": "全部专辑", "page": "alphabetic" }
+  ],
+  "permissions": {
+    "network": ["{setting:server}"]
+  },
+  "settings": [
+    {
+      "key": "server",
+      "label": "服务器地址",
+      "type": "text",
+      "help": "形如 http://192.168.1.10:4533。请直接填写最终地址，不要填会跳转的反代入口。"
+    },
+    {
+      "key": "username",
+      "label": "用户名",
+      "type": "text"
+    },
+    {
+      "key": "password",
+      "label": "密码",
+      "type": "password",
+      "help": "保存在本机插件设置里。若下方填写了 API Key，则不会使用密码。"
+    },
+    {
+      "key": "apiKey",
+      "label": "API Key（可选）",
+      "type": "password",
+      "help": "OpenSubsonic 服务器生成的 API Key。填写后比密码登录更安全，推荐使用。"
+    },
+    {
+      "key": "original",
+      "label": "总是播放原始文件",
+      "type": "boolean",
+      "help": "勾选后不请求服务器转码，无损音质更可靠，但弱网下更容易卡。"
+    }
+  ]
+}
